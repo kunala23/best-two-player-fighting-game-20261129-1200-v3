@@ -1,0 +1,43 @@
+/* Cinder Clash — page chrome. The game itself is drawn on the canvas;
+   this only centres it and keeps the page dark so the stage glows. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #120a1e;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+#stage {
+  width: min(100vw, calc(100vh * 16 / 9));
+  max-width: 1280px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c1440;
+  box-shadow: 0 0 60px rgba(255, 140, 46, 0.25), 0 0 24px rgba(0, 0, 0, 0.8);
+  cursor: default;
+}
+
+#keys {
+  margin: 10px 4px 0;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
